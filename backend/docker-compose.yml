@@ -1,0 +1,13 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: docquery-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: docquery_ai
+    ports:
+      - "3306:3306"
+    volumes:
+      - docquery_mysql_data:/var/lib/mysql
+volumes:
+  docquery_mysql_data:
